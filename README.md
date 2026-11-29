@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,007 · **Forks**: 2,746 · **Open issues**: 1,195 · **Contributors**: 77
+- **Stars**: 18,018 · **Forks**: 2,748 · **Open issues**: 1,195 · **Contributors**: 77
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 25 | 7 | 0 | 5 | 96 |
-| last60d | 2026-09-29 | 2 | 50 | 8 | 1 | 5 | 160 |
-| 90d | 2026-08-30 | 3 | 76 | 9 | 3 | 6 | 343 |
-| last180d | 2026-06-01 | 4 | 85 | 9 | 5 | 7 | 365 |
-| 360d | 2025-12-03 | 6 | 105 | 10 | 19 | 15 | 421 |
-| last720d | 2024-12-08 | 16 | 174 | 10 | 130 | 41 | 900 |
+| 30d | 2026-10-30 | 2 | 24 | 7 | 0 | 5 | 96 |
+| last60d | 2026-09-30 | 2 | 48 | 8 | 1 | 5 | 160 |
+| 90d | 2026-08-31 | 3 | 75 | 9 | 3 | 6 | 343 |
+| last180d | 2026-06-02 | 4 | 85 | 9 | 5 | 7 | 365 |
+| 360d | 2025-12-04 | 6 | 105 | 10 | 19 | 15 | 421 |
+| last720d | 2024-12-09 | 16 | 173 | 10 | 130 | 41 | 900 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for lightweight-charts lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:03:22Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:50:44Z._
