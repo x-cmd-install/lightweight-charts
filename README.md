@@ -14,7 +14,7 @@ x install lightweight-charts
 
 ## Code insight
 
-Total: **160,873** lines of code across **2111** files in the top 5 languages.
+Total: **160,923** lines of code across **2111** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `plugins-2026-11-13` (2026-11-13)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 18,087 · **Forks**: 2,760 · **Open issues**: 1,195 · **Contributors**: 77
+- **Stars**: 18,099 · **Forks**: 2,762 · **Open issues**: 1,195 · **Contributors**: 77
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 575 · **Open PRs**: 11 · **Closed issues**: 1092 · **Open issues**: 103 · **Commits**: 3588
+- **Releases**: 51 · **Merged PRs**: 576 · **Open PRs**: 12 · **Closed issues**: 1092 · **Open issues**: 103 · **Commits**: 3591
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 19 | 8 | 0 | 4 | 87 |
-| last60d | 2026-10-05 | 2 | 44 | 9 | 0 | 5 | 136 |
-| 90d | 2026-09-05 | 3 | 69 | 10 | 3 | 6 | 310 |
-| last180d | 2026-06-07 | 4 | 85 | 10 | 4 | 7 | 363 |
-| 360d | 2025-12-09 | 6 | 103 | 11 | 19 | 15 | 419 |
-| last720d | 2024-12-14 | 16 | 173 | 11 | 129 | 40 | 884 |
+| 30d | 2026-11-05 | 2 | 20 | 9 | 0 | 4 | 89 |
+| last60d | 2026-10-06 | 2 | 43 | 10 | 0 | 5 | 138 |
+| 90d | 2026-09-06 | 3 | 70 | 11 | 3 | 6 | 312 |
+| last180d | 2026-06-08 | 4 | 86 | 11 | 4 | 7 | 365 |
+| 360d | 2025-12-10 | 6 | 104 | 12 | 19 | 15 | 421 |
+| last720d | 2024-12-15 | 16 | 174 | 12 | 129 | 39 | 887 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for lightweight-charts lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:14:40Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:56:16Z._
