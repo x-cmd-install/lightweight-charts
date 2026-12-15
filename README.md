@@ -14,11 +14,11 @@ x install lightweight-charts
 
 ## Code insight
 
-Total: **162,726** lines of code across **2119** files in the top 5 languages.
+Total: **162,706** lines of code across **2119** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 66,703 | 13,016 | 10,551 | 808 |
+| TypeScript | 66,677 | 13,014 | 10,550 | 808 |
 | JavaScript | 56,979 | 3,827 | 6,245 | 974 |
 | Yaml | 18,101 | 19 | 4,156 | 43 |
 | Json | 11,716 | 0 | 1 | 137 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.4.0` (2026-12-09)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
-- **Stars**: 18,298 · **Forks**: 2,802 · **Open issues**: 1,195 · **Contributors**: 77
+- **Stars**: 18,308 · **Forks**: 2,807 · **Open issues**: 1,195 · **Contributors**: 77
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 578 · **Open PRs**: 16 · **Closed issues**: 1092 · **Open issues**: 103 · **Commits**: 3597
+- **Releases**: 52 · **Merged PRs**: 580 · **Open PRs**: 14 · **Closed issues**: 1092 · **Open issues**: 103 · **Commits**: 3606
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 5 | 12 | 0 | 4 | 7 |
-| last60d | 2026-10-15 | 3 | 39 | 13 | 0 | 5 | 118 |
-| 90d | 2026-09-15 | 4 | 61 | 15 | 2 | 5 | 172 |
-| last180d | 2026-06-17 | 5 | 85 | 15 | 4 | 7 | 359 |
-| 360d | 2025-12-19 | 6 | 105 | 16 | 18 | 13 | 419 |
-| last720d | 2024-12-24 | 17 | 173 | 16 | 125 | 39 | 887 |
+| 30d | 2026-11-15 | 1 | 7 | 11 | 0 | 4 | 14 |
+| last60d | 2026-10-16 | 3 | 41 | 11 | 0 | 5 | 125 |
+| 90d | 2026-09-16 | 4 | 60 | 13 | 2 | 5 | 179 |
+| last180d | 2026-06-18 | 5 | 87 | 13 | 4 | 7 | 366 |
+| 360d | 2025-12-20 | 6 | 107 | 14 | 18 | 13 | 426 |
+| last720d | 2024-12-25 | 17 | 175 | 14 | 125 | 39 | 896 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for lightweight-charts lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:36:37Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:59:59Z._
