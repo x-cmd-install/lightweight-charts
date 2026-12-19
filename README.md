@@ -14,14 +14,14 @@ x install lightweight-charts
 
 ## Code insight
 
-Total: **162,706** lines of code across **2119** files in the top 5 languages.
+Total: **163,518** lines of code across **2122** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | TypeScript | 66,677 | 13,014 | 10,550 | 808 |
-| JavaScript | 56,979 | 3,827 | 6,245 | 974 |
+| JavaScript | 57,638 | 4,109 | 6,343 | 977 |
 | Yaml | 18,101 | 19 | 4,156 | 43 |
-| Json | 11,716 | 0 | 1 | 137 |
+| Json | 11,744 | 0 | 1 | 137 |
 | Html | 3,228 | 276 | 33 | 157 |
 
 ## OpenSSF Scorecard
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.4.0` (2026-12-09)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 18,343 · **Forks**: 2,813 · **Open issues**: 1,196 · **Contributors**: 77
+- **Stars**: 18,371 · **Forks**: 2,815 · **Open issues**: 1,196 · **Contributors**: 77
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 580 · **Open PRs**: 19 · **Closed issues**: 1092 · **Open issues**: 104 · **Commits**: 3606
+- **Releases**: 52 · **Merged PRs**: 582 · **Open PRs**: 17 · **Closed issues**: 1092 · **Open issues**: 104 · **Commits**: 3608
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 6 | 16 | 0 | 5 | 14 |
-| last60d | 2026-10-19 | 3 | 41 | 16 | 0 | 6 | 125 |
-| 90d | 2026-09-19 | 3 | 58 | 18 | 2 | 6 | 179 |
-| last180d | 2026-06-21 | 5 | 87 | 18 | 4 | 8 | 366 |
-| 360d | 2025-12-23 | 6 | 107 | 19 | 18 | 14 | 426 |
-| last720d | 2024-12-28 | 17 | 175 | 19 | 125 | 40 | 894 |
+| 30d | 2026-11-19 | 1 | 8 | 13 | 0 | 5 | 16 |
+| last60d | 2026-10-20 | 3 | 42 | 14 | 0 | 6 | 127 |
+| 90d | 2026-09-20 | 3 | 60 | 16 | 2 | 6 | 181 |
+| last180d | 2026-06-22 | 5 | 88 | 16 | 4 | 8 | 368 |
+| 360d | 2025-12-24 | 6 | 109 | 17 | 18 | 14 | 428 |
+| last720d | 2024-12-29 | 17 | 177 | 17 | 125 | 40 | 896 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for lightweight-charts lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:30:23Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:20:28Z._
